@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Foxhole map</title>
+  <link rel="stylesheet" type="text/css" href="style.css?version=1.1"> 
+</head>
+
+<body>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="index.js"></script>
+
+  <header>
+    <nav>
+      <ul>
+        <li><a href="howManyToKill.html">Structure Information</a></li>
+        <li><a href="contact.html">Send your Intel</a></li>
+      </ul>
+    </nav>
+
+    <div class="title">
+      <h1>Foxhole</h1>
+      <h2>Large structures map</h2>
+    </div>
+  </header>
+
+  <div class="basinSionnach-text hide">
+    <h3>Basin Sionnach</h3>
+    <img class="basinSionnach" src="/Resource/Hexes/basinSionnachHex.png" alt="Basin Sionnach map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="speakingWoods-text hide">
+    <h3>Speaking Woods</h3>
+    <img class="speakingWoods" src="/Resource/Hexes/speakingWoodsHex.png" alt="Speaking Woods map">
+    <button class="close-btn">X</button>
+    </a><img class="weather-speakingWoods-1" src="/Resource/Icons/weatherStationIcon.png" alt="Weather Station Icon">
+  </div>
+
+  <div class="howlCounty-text hide">
+    <h3>Howl County</h3>
+    <img class="howlCounty" src="/Resource/Hexes/howlCountyHex.png" alt="Howl County map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="kuuraStrand-text hide">
+    <h3>Kuura Strand</h3>
+    <img class="kuuraStrand" src="/Resource/Hexes/kuuraStrandHex.png" alt="Kuura Strand map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="callumsCape-text hide">
+    <h3>Callum's Cape</h3>
+    <img class="callumsCape" src="/Resource/Hexes/callumsCapeHex.png" alt="Callum's Cape map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="reachingTrail-text hide">
+    <h3>Reaching Trail</h3>
+    <img class="reachingTrail" src="/Resource/Hexes/reachingTrailHex.png" alt="Reaching Trail map">
+    <button class="close-btn">X</button>
+    <img class="IC-reachingTrail-1" src="/Resource/Icons/intelligenceCenterIcon.png" alt="Intel Center Icon">
+    <img class="IC-reachingTrail-2" src="/Resource/Icons/intelligenceCenterIcon.png" alt="Intel Center Icon">
+    <img class="radar-reachingTrail-1" src="/Resource/Icons/radarIcon.png" alt="Radar Icon">
+    <img class="radar-reachingTrail-2" src="/Resource/Icons/radarIcon.png" alt="Radar Icon">
+    <img class="UF-reachingTrail-1" src="/Resource/Icons/undergroundFortressIcon.png" alt="Underground Fortress Icon">
+    <img class="weather-reachingTrail-1" id="weather-rt-1" src="/Resource/Icons/weatherStationIcon.png" alt="Weather Station Icon">
+    <img class="stormCannon-reachingTrail-1" src="/Resource/Icons/stormCannonIcon.png" alt="Storm Cannon Icon">
+  </div>
+
+  <div class="clansheadValley-text hide">
+    <h3>Clanshead Valley</h3>
+    <img class="clansheadValley" src="/Resource/Hexes/clansheadValleyHex.png" alt="Clanshead Valley map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="pariPeak-text hide">
+    <h3>Pari Peak</h3>
+    <img class="pariPeak" src="/Resource/Hexes/pariPeakHex.png" alt="Pari Peak map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="nevishLine-text hide">
+    <h3>Nevish Line</h3>
+    <img class="nevishLine" src="/Resource/Hexes/nevishLineHex.png" alt="Nevish Line map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="theMoors-text hide">
+    <h3>The Moors</h3>
+    <img class="theMoors" src="/Resource/Hexes/theMoorsHex.png" alt="The Moors map">
+    <button class="close-btn">X</button>
+    <img class="IC-theMoors-1" src="/Resource/Icons/intelligenceCenterIcon.png" alt="Intel Center Icon">
+    <img class="UF-theMoors-1" src="/Resource/Icons/undergroundFortressIcon.png" alt="Underground Fortress Icon">
+
+  </div>
+
+  <div class="viperPit-text hide">
+    <h3>Viper Pit</h3>
+    <img class="viperPit" src="/Resource/Hexes/viperPitHex.png" alt="Viper Pit map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="morgensCrossing-text hide">
+    <h3>Morgen's Crossing</h3>
+    <img class="morgensCrossing" src="/Resource/Hexes/morgensCrossingHex.png" alt="Morgen's Crossing map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="olavisWake-text hide">
+    <h3>Olavi's Wake</h3>
+    <img class="olavisWake" src="/Resource/Hexes/olavisWakeHex.png" alt="Olavi's Wake map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="theGutter-text hide">
+    <h3>The Gutter</h3>
+    <img class="theGutter" src="/Resource/Hexes/theGutterHex.png" alt="The Gutter map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="stonecradle-text hide">
+    <h3>Stonecradle</h3>
+    <img class="stonecradle" src="/Resource/Hexes/stonecradleHex.png" alt="Stonecradle map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="callahansPassage-text hide">
+    <h3>Callahan's Passage</h3>
+    <img class="callahansPassage" src="/Resource/Hexes/callahansPassageHex.png" alt="Callahan's Passage map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="weatheredExpanse-text hide">
+    <h3>Weathered Expanse</h3>
+    <img class="weatheredExpanse" src="/Resource/Hexes/weatheredExpanseHex.png" alt="Weathered Expanse map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="godcrofts-text hide">
+    <h3>Godcrofts</h3>
+    <img class="godcrofts" src="/Resource/Hexes/godcroftsHex.png" alt="Godcroft's map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="palantineBerm-text hide">
+    <h3>Palantine Berm</h3>
+    <img class="palantineBerm" src="/Resource/Hexes/palantineBermHex.png" alt="Palantine Berm map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="farranacCoast-text hide">
+    <h3>Farranac Coast</h3>
+    <img class="farranacCoast" src="/Resource/Hexes/farranacCoastHex.png" alt="Farranac Coast map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="theLinnOfMercy-text hide">
+    <h3>The Linn of Mercy</h3>
+    <img class="theLinnOfMercy" src="/Resource/Hexes/theLinnOfMercyHex.png" alt="The Linn of Mercy map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="marbanHollow-text hide">
+    <h3>Marban Hollow</h3>
+    <img class="marbanHollow" src="/Resource/Hexes/marbanHollowHex.png" alt="Marban Hollow map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="stlicanShelf-text hide">
+    <h3>Stlican Shelf</h3>
+    <img class="stlicanShelf" src="/Resource/Hexes/stlicanShelfHex.png" alt="Stlican Shelf map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="lykosIsle-text hide">
+    <h3>Lykos Isle</h3>
+    <img class="lykosIsle" src="/Resource/Hexes/lykosIsleHex.png" alt="Lykos Isle map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="fishermansRow-text hide">
+    <h3>Fisherman's Row</h3>
+    <img class="fishermansRow" src="/Resource/Hexes/fishermansRowHex.png" alt="Fisherman's Row map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="kingsCage-text hide">
+    <h3>King's Cage</h3>
+    <img class="kingsCage" src="/Resource/Hexes/kingsCageHex.png" alt="King's Cage map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="deadlands-text hide">
+    <h3>Deadlands</h3>
+    <img class="deadlands" src="/Resource/Hexes/deadlandsHex.png" alt="Deadlands map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="theClahstra-text hide">
+    <h3>The Clahstra</h3>
+    <img class="theClahstra" src="/Resource/Hexes/theClahstraHex.png" alt="The Clahstra map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="tempestIsland-text hide">
+    <h3>Tempest Island</h3>
+    <img class="tempestIsland" src="/Resource/Hexes/tempestIslandHex.png" alt="Tempest Island map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="theOarbreakerIsles-text hide">
+    <h3>The Oarbreaker Isles</h3>
+    <img class="theOarbreakerIsles" src="/Resource/Hexes/theOarbreakerIslesHex.png" alt="The Oarbreaker Isles map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="westgate-text hide">
+    <h3>Westgate</h3>
+    <img class="westgate" src="/Resource/Hexes/westgateHex.png" alt="Westgate map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="lochMor-text hide">
+    <h3>Loch Mor</h3>
+    <img class="lochMor" src="/Resource/Hexes/lochMorHex.png" alt="Loch Mor map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="theDrownedVale-text hide">
+    <h3>The Drowned Vale</h3>
+    <img class="theDrownedVale" src="/Resource/Hexes/theDrownedValeHex.png" alt="The Drowned Vale map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="endlessShore-text hide">
+    <h3>Endless Shore</h3>
+    <img class="endlessShore" src="/Resource/Hexes/endlessShoreHex.png" alt="Endless Shore map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="theFingers-text hide">
+    <h3>The Fingers</h3>
+    <img class="theFingers" src="/Resource/Hexes/theFingersHex.png" alt="The Fingers map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="stemaLanding-text hide">
+    <h3>Stema Landing</h3>
+    <img class="stemaLanding" src="/Resource/Hexes/stemaLandingHex.png" alt="Stema Landing map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="sableport-text hide">
+    <h3>Sableport</h3>
+    <img class="sableport" src="/Resource/Hexes/sableportHex.png" alt="Sableport map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="umbralWildwood-text hide">
+    <h3>Umbral Wildwood</h3>
+    <img class="umbralWildwood" src="/Resource/Hexes/umbralWildwoodHex.png" alt="Umbral Wildwood map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="allodsBight-text hide">
+    <h3>Allod's Bight</h3>
+    <img class="allodsBight" src="/Resource/Hexes/allodsBightHex.png" alt="Allod's Bight map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="wresta-text hide">
+    <h3>Wresta</h3>
+    <img class="wresta" src="/Resource/Hexes/wrestaHex.png" alt="Wresta map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="pipersEnclave-text hide">
+    <h3>Piper's Enclave</h3>
+    <img class="pipersEnclave" src="/Resource/Hexes/pipersEnclaveHex.png" alt="Piper's Enclave map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="origin-text hide">
+    <h3>Origin</h3>
+    <img class="origin" src="/Resource/Hexes/originHex.png" alt="Origin map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="theHeartlands-text hide">
+    <h3>The Heartlands</h3>
+    <img class="theHeartlands" src="/Resource/Hexes/theHeartlandsHex.png" alt="The Heartlands map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="shackledChasm-text hide">
+    <h3>Shackled Chasm</h3>
+    <img class="shackledChasm" src="/Resource/Hexes/shackledChasmHex.png" alt="Shackled Chasm map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="reaversPass-text hide">
+    <h3>Reaver's Pass</h3>
+    <img class="reaversPass" src="/Resource/Hexes/reaversPassHex.png" alt="Reaver's Pass map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="tyrantFoothills-text hide">
+    <h3>Tyrant Foothills</h3>
+    <img class="tyrantFoothills" src="/Resource/Hexes/tyrantFoothillsHex.png" alt="Tyrant Foothills map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="ashFields-text hide">
+    <h3>Ash Fields</h3>
+    <img class="ashFields" src="/Resource/Hexes/ashFieldsHex.png" alt="Ash Fields map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="greatMarch-text hide">
+    <h3>Great March</h3>
+    <img class="greatMarch" src="/Resource/Hexes/greatMarchHex.png" alt="Great March map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="terminus-text hide">
+    <h3>Terminus</h3>
+    <img class="terminus" src="/Resource/Hexes/terminusHex.png" alt="Terminus map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="onyx-text hide">
+    <h3>Onyx</h3>
+    <img class="onyx" src="/Resource/Hexes/onyxHex.png" alt="Onyx map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="redRiver-text hide">
+    <h3>Red River</h3>
+    <img class="redRiver" src="/Resource/Hexes/redRiverHex.png" alt="Red River map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="acrithia-text hide">
+    <h3>Acrithia</h3>
+    <img class="acrithia" src="/Resource/Hexes/acrithiaHex.png" alt="Acrithia map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="kalokai-text hide">
+    <h3>Kalokai</h3>
+    <img class="kalokai" src="/Resource/Hexes/kalokaiHex.png" alt="Kalokai map">
+    <button class="close-btn">X</button>
+  </div>
+
+  <div class="map">
+    <img src="/Resource/Map/foxholeMap.webp" alt="Foxhole map">
+    <img class="IC-reachingTrail" src="/Resource/Icons/intelligenceCenterIcon.png" alt="Intel Center icon">
+    <img class="radar-reachingTrail" src="/Resource/Icons/radarIcon.png" alt="Radar Icon">
+    <img class="UF-reachingTrail" src="/Resource/Icons/undergroundFortressIcon.png" alt="Underground Fortress Icon">
+    <img class="weather-reachingTrail" src="/Resource/Icons/weatherStationIcon.png" alt="Weather Station Icon">
+    <img class="stormCannon-reachingTrail" src="/Resource/Icons/stormCannonIcon.png" alt="Storm Cannon Icon">
+    <img class="weather-speakingWoods" src="/Resource/Icons/weatherStationIcon.png" alt="Weather Station Icon">
+    <img class="IC-theMoors" src="/Resource/Icons/intelligenceCenterIcon.png" alt="Intel Center icon">
+    <img class="UF-theMoors" src="/Resource/Icons/undergroundFortressIcon.png" alt="Underground Fortress Icon">
+
+
+    <svg width="677mm" height="411mm" viewBox="0 0 677 411" version="1.1" id="svg1" xml:space="preserve"
+      xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg">
+      <defs id="defs1" />
+      <g id="layer1">
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 321.51997,0 34.18078,0.04600372 16.97537,29.12035328 -17.06739,29.396374 -33.76674,0.138012 -16.92936,-29.44238 z"
+          id="basinSionnach" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 271.1459,29.166357 33.49072,0.09201 17.2974,29.44238 -16.83737,29.442378 -34.13475,-0.09201 -16.83737,-29.258365 z"
+          id="speakingWoods" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 372.72211,29.258363 h 33.67474 l 17.2974,29.258365 -17.2974,29.534387 H 372.53809 L 355.70075,58.79275 Z"
+          id="howlCounty" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 118.68959,58.424719 h 33.76673 l 17.11338,29.718402 -17.20539,29.350369 -33.85874,-0.092 -16.83736,-29.718405 z"
+          id="kuuraStrand" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 220.08178,58.608734 33.95074,-0.09201 17.11338,29.718402 -17.11338,29.166364 -33.58271,0.092 -17.3894,-29.626394 z"
+          id="callumsCape" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 322.02601,58.608734 33.67474,0.184016 16.83734,29.718401 -16.74535,29.166359 H 321.75 L 304.91263,88.23513 Z"
+          id="reachingTrail" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 423.69425,58.332713 33.30667,-0.09201 17.3894,29.902417 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.258366 z"
+          id="clansheadValley" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 68.19518,87.916797 33.30667,-0.092 17.3894,29.902413 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="pariPeak" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 169.78955,88.036129 33.30667,-0.092 17.3894,29.902411 -17.02136,29.25837 -33.67471,-0.092 -17.38944,-29.25836 z"
+          id="nevishLine" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 271.037,88.098119 33.30667,-0.092 17.3894,29.902411 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="theMoors" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 373.01055,88.644674 33.30667,-0.092 17.3894,29.902406 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="viperPit" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 474.53113,87.729201 33.30667,-0.092 17.3894,29.902409 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="morgensCrossing" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 16.913562,117.05448 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38942963,-29.25836 z"
+          id="olavisWake" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 119.03316,117.60944 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="theGutter" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 220.34279,117.24546 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="stonecradle" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 322.24157,117.6619 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="callahansPassage" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 423.98066,117.36254 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="weatheredExpanse" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 525.40332,117.21967 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="godcrofts" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 68.038712,146.83068 33.306668,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.674708,-0.092 -17.38943,-29.25836 z"
+          id="palantineBerm" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 170.02761,146.8701 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25838 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="farranacCoast" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 271.10859,147.18656 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="theLinnOfMercy" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 373.14242,147.1257 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="marbanHollow" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 474.68562,146.75708 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="stlicanShelf" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 576.38095,146.56205 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="lykosIsle" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 118.98216,175.94443 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="fishermansRow" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 220.49029,176.48605 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="kingsCage" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 322.43312,176.67673 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="deadlands" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 423.91199,176.22146 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="theClahstra" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 525.50329,176.39506 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="tempestIsland" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 67.687188,205.44705 33.306672,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.674712,-0.092 -17.38943,-29.25836 z"
+          id="theOarbreakerIsles" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 169.86735,205.85045 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="westgate" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 271.58125,205.71599 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="lochMor" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 372.99086,205.59891 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="theDrownedVale" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 474.65983,205.75482 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="endlessShore" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 576.76638,205.4772 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="theFingers" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 118.93841,234.9155 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="stemaLanding" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 220.88993,234.99345 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="sableport" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 322.38125,235.08474 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="umbralWildwood" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 423.87257,235.08879 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="allodsBight" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 525.66848,234.81117 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="wresta" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 627.26731,235.11952 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="pipersEnclave" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 169.84678,264.52333 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="origin" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 271.53402,264.60593 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="theHeartlands" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 373.06823,264.43204 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="shackledChasm" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 474.80299,264.9047 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="reaversPass" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 576.42095,264.57926 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="tyrantFoothills" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 220.50885,293.66198 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="ashFields" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 322.17317,294.13029 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="greatMarch" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 423.54308,294.19114 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="terminus" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 525.85047,294.14333 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="onyx" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 271.10796,323.39694 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="redRiver" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 372.97857,323.75602 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="acrithia" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 322.40821,353.33175 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="kalokai" class="hex-region" />
+      </g>
+    </svg>
+
+  </div>
+
+</body>
+
+</html>

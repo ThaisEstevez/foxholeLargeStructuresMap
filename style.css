@@ -1,0 +1,582 @@
+body {
+    background-image: url(/Resource/Map/planes.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #3b3b3b;
+    margin: 0 0 25px 0;
+    user-select: none;
+}
+
+header {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+.title {
+    text-align: center;
+    margin-left: 42%;
+    font-size: 1.9em;
+    margin-top: 1%;;
+}
+
+nav {
+    background-color: #3c4435;
+    position: fixed;
+    z-index: 102;
+    width: 100%;
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+}
+
+nav > ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+nav > ul li a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 60px;
+    padding: 0 20px;
+
+    color: #cecdcd;
+    text-decoration: none;
+    font-size: 2em;
+}
+
+nav > ul li a:hover {
+    background-color: #777777;
+}
+
+.map {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.map img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    user-select: none;
+
+}
+
+.map svg {
+    position: absolute;
+    max-width: 100%;
+    height: auto;
+    top: 22%;
+    left: 0;
+    user-select: none;
+}
+
+.hide {
+    background-color: rgba(112, 111, 111, 0.836);
+    border-radius: 100px;
+    text-align: center;
+    position: absolute;
+    margin: 0 auto;
+    z-index: 100;
+    padding: 20px;
+}
+
+.close-btn {
+    position: absolute;
+    top: 5%;
+    right: 5%;
+    background-color: rgba(92, 90, 90, 0.836);
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    font-size: 1.5em;
+    float: right;
+    z-index: 101;
+}
+
+.close-btn:hover {
+    background-color: rgba(70, 69, 69, 0.836);
+}
+
+h3 {
+    text-align: center;
+    font-size: 3em;
+    color: #3c4435;
+    text-decoration: underline;
+    text-shadow: 2px 2px 5px rgb(219, 219, 219);
+}
+
+/*---Global Icons---*/
+
+.IC-reachingTrail {
+    background: #1a1a1abe;
+    border-radius: 50%;
+    padding: 10px;
+    width: 2em;
+    position: absolute;
+    top: 50%;
+    left: 46.5%;
+}
+
+.radar-reachingTrail {
+    background: #1a1a1abe;
+    border-radius: 50%;
+    padding: 10px;
+    width: 2em;
+    position: absolute;
+    top: 50%;
+    left: 49%;
+}
+
+.UF-reachingTrail {
+    background: #1a1a1abe;
+    border-radius: 50%;
+    padding: 10px;
+    width: 2em;
+    position: absolute;
+    top: 50%;
+    left: 51.5%;
+}
+
+.weather-reachingTrail {
+    background: #1a1a1abe;
+    border-radius: 50%;
+    padding: 10px;
+    width: 2em;
+    position: absolute;
+    top: 53.7%;
+    left: 47.7%;
+}
+
+.stormCannon-reachingTrail {
+    background: #1a1a1abe;
+    border-radius: 50%;
+    padding: 10px;
+    width: 2em;
+    position: absolute;
+    top: 53.7%;
+    left: 50.3%;
+}
+
+.weather-speakingWoods {
+    background: #1a1a1abe;
+    border-radius: 50%;
+    padding: 10px;
+    width: 2em;
+    position: absolute;
+    top: 41%;
+    left: 41.4%;
+}
+
+.IC-theMoors     {
+    background: #1a1a1abe;
+    border-radius: 50%;
+    padding: 10px;
+    width: 2em;
+    position: absolute;
+    top: 59%;
+    left: 40.5%;
+}
+
+.UF-theMoors {
+    background: #1a1a1abe;
+    border-radius: 50%;
+    padding: 10px;
+    width: 2em;
+    position: absolute;
+    top: 59%;
+    left: 43%;
+}
+
+/*---Basin Sionnach---*/
+
+.basinSionnach-text {
+    top: 18%;
+    left: 54%;
+}
+
+/*---Speaking Woods---*/
+
+.speakingWoods-text {
+    top: 28%;
+    left: 46%;
+}
+
+.weather-speakingWoods-1 {
+    background: #1a1a1abe;
+    border-radius: 50%;
+    padding: 10px;
+    width: 5%;
+    position: absolute;
+    top: 68%;
+    left: 40%;
+}
+
+/*---Howl County---*/
+
+.howlCounty-text {
+    top: 28%;
+    left: 61%;
+}
+
+/*---Kuura Strand---*/
+
+.kuuraStrand-text {
+    top: 36%;
+    left: 24%;
+}
+
+/*---Callum's Cape---*/
+
+.callumsCape-text {
+    top: 36%;
+    left: 39%;
+}
+
+/*---Reaching Trail---*/
+
+.reachingTrail-text {
+    top: 36%;
+    left: 54%;
+}
+
+.IC-reachingTrail-1{
+    background: #1a1a1abe;
+    border-radius: 50%;
+    padding: 10px;
+    width: 5%;
+    position: absolute;
+    top: 60%;
+    left: 80%;
+}
+
+.IC-reachingTrail-2{
+    background: #1a1a1abe;
+    border-radius: 50%;
+    padding: 10px;
+    width: 5%;
+    position: absolute;
+    top: 57%;
+    left: 85%;
+}
+
+.radar-reachingTrail-1{
+    background: #1a1a1abe;
+    border-radius: 50%;
+    padding: 10px;
+    width: 5%;
+    position: absolute;
+    top: 55%;
+    left: 80%;
+}
+.radar-reachingTrail-2{
+    background: #1a1a1abe;
+    border-radius: 50%;
+    padding: 10px;
+    width: 5%;
+    position: absolute;
+    top: 35%;
+    left: 20%;
+}
+
+.UF-reachingTrail-1{
+    background: #1a1a1abe;
+    border-radius: 50%;
+    padding: 10px;
+    width: 5%;
+    position: absolute;
+    top: 50%;
+    left: 45%;
+}
+
+.weather-reachingTrail-1 {
+    background: #1a1a1abe;
+    border-radius: 50%;
+    padding: 10px;
+    width: 5%;
+    position: absolute;
+    top: 75%;
+    left: 55%;
+}
+
+.stormCannon-reachingTrail-1 {
+    background: #1a1a1abe;
+    border-radius: 50%;
+    padding: 10px;
+    width: 5%;
+    position: absolute;
+    top: 60%;
+    left: 20%;
+}
+
+/*---Clanshead Valley---*/
+
+.clansheadValley-text {
+    top: 36%;
+    left: 69%;
+}
+
+/*---Pari Peak---*/
+
+.pariPeak-text {
+    top: 44%;
+    left: 16%;
+}
+
+.nevishLine-text {
+    top: 44%;
+    left: 31%;
+}
+
+.theMoors-text {
+    top: 44%;
+    left: 46%;
+}
+
+.IC-theMoors-1{
+    background: #1a1a1abe;
+    border-radius: 50%;
+    padding: 10px;
+    width: 5%;
+    position: absolute;
+    top: 70%;
+    left: 60%;
+}
+
+.UF-theMoors-1{
+    background: #1a1a1abe;
+    border-radius: 50%;
+    padding: 10px;
+    width: 5%;
+    position: absolute;
+    top: 80%;
+    left: 35%;
+}
+
+
+.viperPit-text {
+    top: 44%;
+    left: 61%;
+}
+
+.morgensCrossing-text {
+    top: 44%;
+    left: 39%;
+}
+
+.olavisWake-text {
+    top: 52%;
+    left: 9%;
+}
+
+.theGutter-text {
+    top: 52%;
+    left: 24%;
+}
+
+.stonecradle-text {
+    top: 52%;
+    left: 39%
+}
+
+.callahansPassage-text {
+    top: 52%;
+    left: 54%;
+}
+
+.weatheredExpanse-text {
+    top: 52%;
+    left: 69%;
+}
+
+.godcrofts-text {
+    top: 52%;
+    left: 47%;
+}
+
+.palantineBerm-text {
+    top: 60%;
+    left: 16%;
+}
+
+.farranacCoast-text {
+    top: 60%;
+    left: 31%;
+}
+
+.theLinnOfMercy-text {
+    top: 60%;
+    left: 46%;
+}
+
+.marbanHollow-text {
+    top: 60%;
+    left: 61%;
+}
+
+.stlicanShelf-text {
+    top: 60%;
+    left: 39%;
+}
+
+.lykosIsle-text{
+    top: 60%;
+    left: 55%;
+}
+
+.fishermansRow-text {
+    top: 68%;
+    left: 24%;
+}
+
+.kingsCage-text {
+    top: 68%;
+    left: 39%;
+}
+
+.deadlands-text {
+    top: 68%;
+    left: 54%;
+}
+
+.theClahstra-text {
+    top: 68%;
+    left: 69%;
+}
+
+.tempestIsland-text {
+    top: 68%;
+    left: 47%;
+}
+
+.theOarbreakerIsles-text {
+    top: 76%;
+    left: 16%;
+}
+
+.westgate-text {
+    top: 68%;
+    left: 31%;
+}
+
+.lochMor-text {
+    top: 68%;
+    left: 46%;
+}
+
+.theDrownedVale-text {
+    top: 68%;
+    left: 61%;
+}
+
+.endlessShore-text {
+    top: 68%;
+    left: 39%;
+}
+
+.theFingers-text{
+    top: 68%;
+    left: 55%;
+}
+
+.stemaLanding-text {
+    top: 84%;
+    left: 24%;
+}
+
+.sableport-text {
+    top: 84%;
+    left: 39%;
+}
+
+.umbralWildwood-text {
+    top: 84%;
+    left: 54%;
+}
+
+.allodsBight-text {
+    top: 84%;
+    left: 69%;
+}
+
+.wresta-text {
+    top: 84%;
+    left: 47%;
+}
+
+.pipersEnclave-text {
+    top: 84%;
+    left: 62%;
+}
+
+.origin-text {
+    top: 86%;
+    left: 31%;
+}
+
+.theHeartlands-text {
+    top: 86%;
+    left: 46%;
+}
+
+.shackledChasm-text {
+    top: 86%;
+    left: 61%;
+}
+
+.reaversPass-text {
+    top: 86%;
+    left: 39%;
+}
+
+.tyrantFoothills-text{
+    top: 86%;
+    left: 55%;
+}
+
+.ashFields-text {
+    top: 86%;
+    left: 39%;
+}
+
+.greatMarch-text {
+    top: 86%;
+    left: 54%;
+}
+
+.terminus-text {
+    top: 86%;
+    left: 69%;
+}
+
+.onyx-text{
+    top: 86%;
+    left: 47%;
+}
+
+.redRiver-text {
+    top: 86%;
+    left: 46%;
+}
+
+.acrithia-text {
+    top: 86%;
+    left: 61%;
+}
+
+.kalokai-text {
+    top: 86%;
+    left: 54%;
+}
