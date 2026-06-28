@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <title>Foxhole map</title>
-  <link rel="stylesheet" type="text/css" href="style.css?version=1.1"> 
+  <link rel="stylesheet" type="text/css" href="style.css?version=1.1">
 </head>
 
 <body>
@@ -27,346 +27,413 @@
 
   <div class="basinSionnach-text hide">
     <h3>Basin Sionnach</h3>
-    <img class="basinSionnach" src="/Resource/Hexes/basinSionnachHex.png" alt="Basin Sionnach map">
+    <img class="basinSionnach miniMap" src="/Resource/Hexes/basinSionnachHex.png" alt="Basin Sionnach map">
     <button class="close-btn">X</button>
+
   </div>
 
   <div class="speakingWoods-text hide">
     <h3>Speaking Woods</h3>
-    <img class="speakingWoods" src="/Resource/Hexes/speakingWoodsHex.png" alt="Speaking Woods map">
+    <img class="speakingWoods miniMap" src="/Resource/Hexes/speakingWoodsHex.png" alt="Speaking Woods map">
     <button class="close-btn">X</button>
-    </a><img class="weather-speakingWoods-1" src="/Resource/Icons/weatherStationIcon.png" alt="Weather Station Icon">
+    </a><img class="weather-speakingWoods-1 miniMapIcon" src="/Resource/Icons/weatherStationIcon.png"
+      alt="Weather Station Icon">
   </div>
 
   <div class="howlCounty-text hide">
     <h3>Howl County</h3>
-    <img class="howlCounty" src="/Resource/Hexes/howlCountyHex.png" alt="Howl County map">
+    <img class="howlCounty miniMap" src="/Resource/Hexes/howlCountyHex.png" alt="Howl County map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="kuuraStrand-text hide">
     <h3>Kuura Strand</h3>
-    <img class="kuuraStrand" src="/Resource/Hexes/kuuraStrandHex.png" alt="Kuura Strand map">
+    <img class="kuuraStrand miniMap" src="/Resource/Hexes/kuuraStrandHex.png" alt="Kuura Strand map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="callumsCape-text hide">
     <h3>Callum's Cape</h3>
-    <img class="callumsCape" src="/Resource/Hexes/callumsCapeHex.png" alt="Callum's Cape map">
+    <img class="callumsCape miniMap" src="/Resource/Hexes/callumsCapeHex.png" alt="Callum's Cape map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="reachingTrail-text hide">
     <h3>Reaching Trail</h3>
-    <img class="reachingTrail" src="/Resource/Hexes/reachingTrailHex.png" alt="Reaching Trail map">
+    <img class="reachingTrail miniMap" src="/Resource/Hexes/reachingTrailHex.png" alt="Reaching Trail map">
     <button class="close-btn">X</button>
-    <img class="IC-reachingTrail-1" src="/Resource/Icons/intelligenceCenterIcon.png" alt="Intel Center Icon">
-    <img class="IC-reachingTrail-2" src="/Resource/Icons/intelligenceCenterIcon.png" alt="Intel Center Icon">
-    <img class="radar-reachingTrail-1" src="/Resource/Icons/radarIcon.png" alt="Radar Icon">
-    <img class="radar-reachingTrail-2" src="/Resource/Icons/radarIcon.png" alt="Radar Icon">
-    <img class="UF-reachingTrail-1" src="/Resource/Icons/undergroundFortressIcon.png" alt="Underground Fortress Icon">
-    <img class="weather-reachingTrail-1" id="weather-rt-1" src="/Resource/Icons/weatherStationIcon.png" alt="Weather Station Icon">
-    <img class="stormCannon-reachingTrail-1" src="/Resource/Icons/stormCannonIcon.png" alt="Storm Cannon Icon">
+    <img class="IC-reachingTrail-1 miniMapIcon" src="/Resource/Icons/intelligenceCenterIcon.png"
+      alt="Intel Center Icon">
+    <img class="IC-reachingTrail-2 miniMapIcon" src="/Resource/Icons/intelligenceCenterIcon.png"
+      alt="Intel Center Icon">
+    <img class="radar-reachingTrail-1 miniMapIcon" src="/Resource/Icons/radarIcon.png" alt="Radar Icon">
+    <img class="radar-reachingTrail-2 miniMapIcon" src="/Resource/Icons/radarIcon.png" alt="Radar Icon">
+    <img class="UF-reachingTrail-1 miniMapIcon" src="/Resource/Icons/undergroundFortressIcon.png"
+      alt="Underground Fortress Icon">
+    <img class="weather-reachingTrail-1 miniMapIcon" id="weather-reachingTrail-1" src="/Resource/Icons/weatherStationIcon.png"
+      alt="Weather Station Icon">
+    <img class="stormCannon-reachingTrail-1 miniMapIcon" src="/Resource/Icons/stormCannonIcon.png"
+      alt="Storm Cannon Icon">
   </div>
+
+  <!---Slides--->
+
+  <div id="weather-reachingTrail-1-screenshot" class="slider occult hide">
+    <button class="close-screenshot">X</button>
+    <h3>Screenshot</h3>
+    <input type="radio" name="slider" class="slide1" checked>
+    <input type="radio" name="slider" class="slide2">
+    <input type="radio" name="slider" class="slide3">
+    <input type="radio" name="slider" class="slide4">
+    <div class="slides">    
+      <div class="overflow">
+        <div class="inner">
+          <div class="slide slide_1">
+            <div class="slide-content">
+              <img class="screenshot-img" src="/Resource/Screenshots/screenshot.png" alt="">
+              <p class="screenshot-text">North defenses</p>
+            </div>
+          </div>
+          <div class="slide slide_2">
+            <div class="slide-content">
+              <img class="screenshot-img" src="/Resource/Screenshots/screenshot2.png" alt="">
+              <p class="screenshot-text">South defenses</p>
+            </div>
+          </div>
+          <div class="slide slide_3">
+            <div class="slide-content">
+              <img class="screenshot-img" src="/Resource/Screenshots/screenshot.png" alt="">
+              <p class="screenshot-text">East defenses</p>
+            </div>
+          </div>
+          <div class="slide slide_4">
+            <div class="slide-content">
+              <img class="screenshot-img" src="/Resource/Screenshots/screenshot.png" alt="">
+              <p class="screenshot-text">West defenses</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="controls">
+      <label for="slide1"></label>
+      <label for="slide2"></label>
+      <label for="slide3"></label>
+      <label for="slide4"></label>
+    </div>
+    <div class="bullets">
+      <label for="slide1"></label>
+      <label for="slide2"></label>
+      <label for="slide3"></label>
+      <label for="slide4"></label>
+    </div>
+  </div>
+
 
   <div class="clansheadValley-text hide">
     <h3>Clanshead Valley</h3>
-    <img class="clansheadValley" src="/Resource/Hexes/clansheadValleyHex.png" alt="Clanshead Valley map">
+    <img class="clansheadValley miniMap" src="/Resource/Hexes/clansheadValleyHex.png" alt="Clanshead Valley map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="pariPeak-text hide">
     <h3>Pari Peak</h3>
-    <img class="pariPeak" src="/Resource/Hexes/pariPeakHex.png" alt="Pari Peak map">
+    <img class="pariPeak miniMap" src="/Resource/Hexes/pariPeakHex.png" alt="Pari Peak map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="nevishLine-text hide">
     <h3>Nevish Line</h3>
-    <img class="nevishLine" src="/Resource/Hexes/nevishLineHex.png" alt="Nevish Line map">
+    <img class="nevishLine miniMap" src="/Resource/Hexes/nevishLineHex.png" alt="Nevish Line map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="theMoors-text hide">
     <h3>The Moors</h3>
-    <img class="theMoors" src="/Resource/Hexes/theMoorsHex.png" alt="The Moors map">
+    <img class="theMoors miniMap" src="/Resource/Hexes/theMoorsHex.png" alt="The Moors map">
     <button class="close-btn">X</button>
-    <img class="IC-theMoors-1" src="/Resource/Icons/intelligenceCenterIcon.png" alt="Intel Center Icon">
-    <img class="UF-theMoors-1" src="/Resource/Icons/undergroundFortressIcon.png" alt="Underground Fortress Icon">
+    <img class="IC-theMoors-1 miniMapIcon" src="/Resource/Icons/intelligenceCenterIcon.png" alt="Intel Center Icon">
+    <img class="UF-theMoors-1 miniMapIcon" src="/Resource/Icons/undergroundFortressIcon.png"
+      alt="Underground Fortress Icon">
 
   </div>
 
   <div class="viperPit-text hide">
     <h3>Viper Pit</h3>
-    <img class="viperPit" src="/Resource/Hexes/viperPitHex.png" alt="Viper Pit map">
+    <img class="viperPit miniMap" src="/Resource/Hexes/viperPitHex.png" alt="Viper Pit map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="morgensCrossing-text hide">
     <h3>Morgen's Crossing</h3>
-    <img class="morgensCrossing" src="/Resource/Hexes/morgensCrossingHex.png" alt="Morgen's Crossing map">
+    <img class="morgensCrossing miniMap" src="/Resource/Hexes/morgensCrossingHex.png" alt="Morgen's Crossing map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="olavisWake-text hide">
     <h3>Olavi's Wake</h3>
-    <img class="olavisWake" src="/Resource/Hexes/olavisWakeHex.png" alt="Olavi's Wake map">
+    <img class="olavisWake miniMap" src="/Resource/Hexes/olavisWakeHex.png" alt="Olavi's Wake map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="theGutter-text hide">
     <h3>The Gutter</h3>
-    <img class="theGutter" src="/Resource/Hexes/theGutterHex.png" alt="The Gutter map">
+    <img class="theGutter miniMap" src="/Resource/Hexes/theGutterHex.png" alt="The Gutter map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="stonecradle-text hide">
     <h3>Stonecradle</h3>
-    <img class="stonecradle" src="/Resource/Hexes/stonecradleHex.png" alt="Stonecradle map">
+    <img class="stonecradle miniMap" src="/Resource/Hexes/stonecradleHex.png" alt="Stonecradle map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="callahansPassage-text hide">
     <h3>Callahan's Passage</h3>
-    <img class="callahansPassage" src="/Resource/Hexes/callahansPassageHex.png" alt="Callahan's Passage map">
+    <img class="callahansPassage miniMap" src="/Resource/Hexes/callahansPassageHex.png" alt="Callahan's Passage map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="weatheredExpanse-text hide">
     <h3>Weathered Expanse</h3>
-    <img class="weatheredExpanse" src="/Resource/Hexes/weatheredExpanseHex.png" alt="Weathered Expanse map">
+    <img class="weatheredExpanse miniMap" src="/Resource/Hexes/weatheredExpanseHex.png" alt="Weathered Expanse map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="godcrofts-text hide">
     <h3>Godcrofts</h3>
-    <img class="godcrofts" src="/Resource/Hexes/godcroftsHex.png" alt="Godcroft's map">
+    <img class="godcrofts miniMap" src="/Resource/Hexes/godcroftsHex.png" alt="Godcroft's map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="palantineBerm-text hide">
     <h3>Palantine Berm</h3>
-    <img class="palantineBerm" src="/Resource/Hexes/palantineBermHex.png" alt="Palantine Berm map">
+    <img class="palantineBerm miniMap" src="/Resource/Hexes/palantineBermHex.png" alt="Palantine Berm map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="farranacCoast-text hide">
     <h3>Farranac Coast</h3>
-    <img class="farranacCoast" src="/Resource/Hexes/farranacCoastHex.png" alt="Farranac Coast map">
+    <img class="farranacCoast miniMap" src="/Resource/Hexes/farranacCoastHex.png" alt="Farranac Coast map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="theLinnOfMercy-text hide">
     <h3>The Linn of Mercy</h3>
-    <img class="theLinnOfMercy" src="/Resource/Hexes/theLinnOfMercyHex.png" alt="The Linn of Mercy map">
+    <img class="theLinnOfMercy miniMap" src="/Resource/Hexes/theLinnOfMercyHex.png" alt="The Linn of Mercy map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="marbanHollow-text hide">
     <h3>Marban Hollow</h3>
-    <img class="marbanHollow" src="/Resource/Hexes/marbanHollowHex.png" alt="Marban Hollow map">
+    <img class="marbanHollow miniMap" src="/Resource/Hexes/marbanHollowHex.png" alt="Marban Hollow map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="stlicanShelf-text hide">
     <h3>Stlican Shelf</h3>
-    <img class="stlicanShelf" src="/Resource/Hexes/stlicanShelfHex.png" alt="Stlican Shelf map">
+    <img class="stlicanShelf miniMap" src="/Resource/Hexes/stlicanShelfHex.png" alt="Stlican Shelf map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="lykosIsle-text hide">
     <h3>Lykos Isle</h3>
-    <img class="lykosIsle" src="/Resource/Hexes/lykosIsleHex.png" alt="Lykos Isle map">
+    <img class="lykosIsle miniMap" src="/Resource/Hexes/lykosIsleHex.png" alt="Lykos Isle map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="fishermansRow-text hide">
     <h3>Fisherman's Row</h3>
-    <img class="fishermansRow" src="/Resource/Hexes/fishermansRowHex.png" alt="Fisherman's Row map">
+    <img class="fishermansRow miniMap" src="/Resource/Hexes/fishermansRowHex.png" alt="Fisherman's Row map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="kingsCage-text hide">
     <h3>King's Cage</h3>
-    <img class="kingsCage" src="/Resource/Hexes/kingsCageHex.png" alt="King's Cage map">
+    <img class="kingsCage miniMap" src="/Resource/Hexes/kingsCageHex.png" alt="King's Cage map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="deadlands-text hide">
     <h3>Deadlands</h3>
-    <img class="deadlands" src="/Resource/Hexes/deadlandsHex.png" alt="Deadlands map">
+    <img class="deadlands miniMap" src="/Resource/Hexes/deadlandsHex.png" alt="Deadlands map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="theClahstra-text hide">
     <h3>The Clahstra</h3>
-    <img class="theClahstra" src="/Resource/Hexes/theClahstraHex.png" alt="The Clahstra map">
+    <img class="theClahstra miniMap" src="/Resource/Hexes/theClahstraHex.png" alt="The Clahstra map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="tempestIsland-text hide">
     <h3>Tempest Island</h3>
-    <img class="tempestIsland" src="/Resource/Hexes/tempestIslandHex.png" alt="Tempest Island map">
+    <img class="tempestIsland miniMap" src="/Resource/Hexes/tempestIslandHex.png" alt="Tempest Island map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="theOarbreakerIsles-text hide">
     <h3>The Oarbreaker Isles</h3>
-    <img class="theOarbreakerIsles" src="/Resource/Hexes/theOarbreakerIslesHex.png" alt="The Oarbreaker Isles map">
+    <img class="theOarbreakerIsles miniMap" src="/Resource/Hexes/theOarbreakerIslesHex.png"
+      alt="The Oarbreaker Isles map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="westgate-text hide">
     <h3>Westgate</h3>
-    <img class="westgate" src="/Resource/Hexes/westgateHex.png" alt="Westgate map">
+    <img class="westgate miniMap" src="/Resource/Hexes/westgateHex.png" alt="Westgate map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="lochMor-text hide">
     <h3>Loch Mor</h3>
-    <img class="lochMor" src="/Resource/Hexes/lochMorHex.png" alt="Loch Mor map">
+    <img class="lochMor miniMap" src="/Resource/Hexes/lochMorHex.png" alt="Loch Mor map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="theDrownedVale-text hide">
     <h3>The Drowned Vale</h3>
-    <img class="theDrownedVale" src="/Resource/Hexes/theDrownedValeHex.png" alt="The Drowned Vale map">
+    <img class="theDrownedVale miniMap" src="/Resource/Hexes/theDrownedValeHex.png" alt="The Drowned Vale map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="endlessShore-text hide">
     <h3>Endless Shore</h3>
-    <img class="endlessShore" src="/Resource/Hexes/endlessShoreHex.png" alt="Endless Shore map">
+    <img class="endlessShore miniMap" src="/Resource/Hexes/endlessShoreHex.png" alt="Endless Shore map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="theFingers-text hide">
     <h3>The Fingers</h3>
-    <img class="theFingers" src="/Resource/Hexes/theFingersHex.png" alt="The Fingers map">
+    <img class="theFingers miniMap" src="/Resource/Hexes/theFingersHex.png" alt="The Fingers map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="stemaLanding-text hide">
     <h3>Stema Landing</h3>
-    <img class="stemaLanding" src="/Resource/Hexes/stemaLandingHex.png" alt="Stema Landing map">
+    <img class="stemaLanding miniMap" src="/Resource/Hexes/stemaLandingHex.png" alt="Stema Landing map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="sableport-text hide">
     <h3>Sableport</h3>
-    <img class="sableport" src="/Resource/Hexes/sableportHex.png" alt="Sableport map">
+    <img class="sableport miniMap" src="/Resource/Hexes/sableportHex.png" alt="Sableport map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="umbralWildwood-text hide">
     <h3>Umbral Wildwood</h3>
-    <img class="umbralWildwood" src="/Resource/Hexes/umbralWildwoodHex.png" alt="Umbral Wildwood map">
+    <img class="umbralWildwood miniMap" src="/Resource/Hexes/umbralWildwoodHex.png" alt="Umbral Wildwood map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="allodsBight-text hide">
     <h3>Allod's Bight</h3>
-    <img class="allodsBight" src="/Resource/Hexes/allodsBightHex.png" alt="Allod's Bight map">
+    <img class="allodsBight miniMap" src="/Resource/Hexes/allodsBightHex.png" alt="Allod's Bight map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="wresta-text hide">
     <h3>Wresta</h3>
-    <img class="wresta" src="/Resource/Hexes/wrestaHex.png" alt="Wresta map">
+    <img class="wresta miniMap" src="/Resource/Hexes/wrestaHex.png" alt="Wresta map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="pipersEnclave-text hide">
     <h3>Piper's Enclave</h3>
-    <img class="pipersEnclave" src="/Resource/Hexes/pipersEnclaveHex.png" alt="Piper's Enclave map">
+    <img class="pipersEnclave miniMap" src="/Resource/Hexes/pipersEnclaveHex.png" alt="Piper's Enclave map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="origin-text hide">
     <h3>Origin</h3>
-    <img class="origin" src="/Resource/Hexes/originHex.png" alt="Origin map">
+    <img class="origin miniMap" src="/Resource/Hexes/originHex.png" alt="Origin map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="theHeartlands-text hide">
     <h3>The Heartlands</h3>
-    <img class="theHeartlands" src="/Resource/Hexes/theHeartlandsHex.png" alt="The Heartlands map">
+    <img class="theHeartlands miniMap" src="/Resource/Hexes/theHeartlandsHex.png" alt="The Heartlands map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="shackledChasm-text hide">
     <h3>Shackled Chasm</h3>
-    <img class="shackledChasm" src="/Resource/Hexes/shackledChasmHex.png" alt="Shackled Chasm map">
+    <img class="shackledChasm miniMap" src="/Resource/Hexes/shackledChasmHex.png" alt="Shackled Chasm map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="reaversPass-text hide">
     <h3>Reaver's Pass</h3>
-    <img class="reaversPass" src="/Resource/Hexes/reaversPassHex.png" alt="Reaver's Pass map">
+    <img class="reaversPass miniMap" src="/Resource/Hexes/reaversPassHex.png" alt="Reaver's Pass map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="tyrantFoothills-text hide">
     <h3>Tyrant Foothills</h3>
-    <img class="tyrantFoothills" src="/Resource/Hexes/tyrantFoothillsHex.png" alt="Tyrant Foothills map">
+    <img class="tyrantFoothills miniMap" src="/Resource/Hexes/tyrantFoothillsHex.png" alt="Tyrant Foothills map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="ashFields-text hide">
     <h3>Ash Fields</h3>
-    <img class="ashFields" src="/Resource/Hexes/ashFieldsHex.png" alt="Ash Fields map">
+    <img class="ashFields miniMap" src="/Resource/Hexes/ashFieldsHex.png" alt="Ash Fields map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="greatMarch-text hide">
     <h3>Great March</h3>
-    <img class="greatMarch" src="/Resource/Hexes/greatMarchHex.png" alt="Great March map">
+    <img class="greatMarch miniMap" src="/Resource/Hexes/greatMarchHex.png" alt="Great March map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="terminus-text hide">
     <h3>Terminus</h3>
-    <img class="terminus" src="/Resource/Hexes/terminusHex.png" alt="Terminus map">
+    <img class="terminus miniMap" src="/Resource/Hexes/terminusHex.png" alt="Terminus map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="onyx-text hide">
     <h3>Onyx</h3>
-    <img class="onyx" src="/Resource/Hexes/onyxHex.png" alt="Onyx map">
+    <img class="onyx miniMap" src="/Resource/Hexes/onyxHex.png" alt="Onyx map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="redRiver-text hide">
     <h3>Red River</h3>
-    <img class="redRiver" src="/Resource/Hexes/redRiverHex.png" alt="Red River map">
+    <img class="redRiver miniMap" src="/Resource/Hexes/redRiverHex.png" alt="Red River map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="acrithia-text hide">
     <h3>Acrithia</h3>
-    <img class="acrithia" src="/Resource/Hexes/acrithiaHex.png" alt="Acrithia map">
+    <img class="acrithia miniMap" src="/Resource/Hexes/acrithiaHex.png" alt="Acrithia map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="kalokai-text hide">
     <h3>Kalokai</h3>
-    <img class="kalokai" src="/Resource/Hexes/kalokaiHex.png" alt="Kalokai map">
+    <img class="kalokai miniMap" src="/Resource/Hexes/kalokaiHex.png" alt="Kalokai map">
     <button class="close-btn">X</button>
   </div>
 
   <div class="map">
     <img src="/Resource/Map/foxholeMap.webp" alt="Foxhole map">
-    <img class="IC-reachingTrail" src="/Resource/Icons/intelligenceCenterIcon.png" alt="Intel Center icon">
-    <img class="radar-reachingTrail" src="/Resource/Icons/radarIcon.png" alt="Radar Icon">
-    <img class="UF-reachingTrail" src="/Resource/Icons/undergroundFortressIcon.png" alt="Underground Fortress Icon">
-    <img class="weather-reachingTrail" src="/Resource/Icons/weatherStationIcon.png" alt="Weather Station Icon">
-    <img class="stormCannon-reachingTrail" src="/Resource/Icons/stormCannonIcon.png" alt="Storm Cannon Icon">
-    <img class="weather-speakingWoods" src="/Resource/Icons/weatherStationIcon.png" alt="Weather Station Icon">
-    <img class="IC-theMoors" src="/Resource/Icons/intelligenceCenterIcon.png" alt="Intel Center icon">
-    <img class="UF-theMoors" src="/Resource/Icons/undergroundFortressIcon.png" alt="Underground Fortress Icon">
+    <img class="IC-reachingTrail globalIcon" src="/Resource/Icons/intelligenceCenterIcon.png" alt="Intel Center icon">
+    <img class="radar-reachingTrail globalIcon" src="/Resource/Icons/radarIcon.png" alt="Radar Icon">
+    <img class="UF-reachingTrail globalIcon" src="/Resource/Icons/undergroundFortressIcon.png"
+      alt="Underground Fortress Icon">
+    <img class="weather-reachingTrail globalIcon" src="/Resource/Icons/weatherStationIcon.png"
+      alt="Weather Station Icon">
+    <img class="stormCannon-reachingTrail globalIcon" src="/Resource/Icons/stormCannonIcon.png" alt="Storm Cannon Icon">
+    <img class="weather-speakingWoods globalIcon" src="/Resource/Icons/weatherStationIcon.png"
+      alt="Weather Station Icon">
+    <img class="IC-theMoors globalIcon" src="/Resource/Icons/intelligenceCenterIcon.png" alt="Intel Center icon">
+    <img class="UF-theMoors globalIcon" src="/Resource/Icons/undergroundFortressIcon.png"
+      alt="Underground Fortress Icon">
 
 
-    <svg width="677mm" height="411mm" viewBox="0 0 677 411" version="1.1" id="svg1" xml:space="preserve"
+    <svg width="100%" height="100%" viewBox="0 0 677 411" version="1.1" id="svg1" xml:space="preserve"
       xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg">
       <defs id="defs1" />
       <g id="layer1">
