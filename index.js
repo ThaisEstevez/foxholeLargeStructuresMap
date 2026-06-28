@@ -31,7 +31,7 @@ $(document).ready(function(){
   });
 
   $(document).on("click", ".close-screenshot", function(){
-    $(this).parent().hide();
+    $("#slider").hide();
   });
 
 });
