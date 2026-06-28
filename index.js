@@ -6,6 +6,7 @@ $(document).ready(function(){
   $(".hex-region").click(function(){
 
     const id = $(this).attr("id");
+    
 
     $(".hide").hide();
 
@@ -16,22 +17,35 @@ $(document).ready(function(){
   });
 
   $(document).on("click", ".close-btn", function(){
+
     $(this).parent().hide();
+
+    $(".reachingTrail-text").removeClass("move");
+
   });
 
   $(document).on("click", ".close-btn", function(){
+
     $(".reachingTrail-screenshot").hide();
   });
 
   $(".occult").hide();
 
   $(".weather-reachingTrail-1").click(function(){
+
     $(".occult").hide();
+
     $(".reachingTrail-screenshot").fadeIn(300);
+
+    $(".reachingTrail-text").addClass("move");;
+
   });
 
   $(document).on("click", ".close-screenshot", function(){
-    $(this).parent().hide();
+
+    $("#slider").hide();
+    
+    $(".reachingTrail-text").removeClass("move");
   });
 
 });
