@@ -1,37 +1,58 @@
 
-$(document).ready(function(){
+$(document).ready(function () {
 
   $(".hide").hide();
 
-  $(".hex-region").click(function(){
+  $(".hex-region").click(function () {
 
     const id = $(this).attr("id");
 
+
     $(".hide").hide();
+
+    $(".reachingTrail-text").removeClass("move");
 
     $("." + id + "-text").fadeIn(300);
 
-    $(".reachingTrail-screenshot").hide();
+    $(".slider").hide();
 
   });
 
-  $(document).on("click", ".close-btn", function(){
+  $(document).on("click", ".close-btn", function () {
+
     $(this).parent().hide();
+
+    $(".reachingTrail-text").removeClass("move");
+
   });
 
-  $(document).on("click", ".close-btn", function(){
-    $(".reachingTrail-screenshot").hide();
+  $(document).on("click", ".close-btn", function () {
+
+    $(".slider").hide();
+
   });
 
   $(".occult").hide();
 
-  $(".weather-reachingTrail-1").click(function(){
+  $(".miniMapIcon").click(function () {
+
+    const id = $(this).attr("id");
+
     $(".occult").hide();
-    $(".reachingTrail-screenshot").fadeIn(300);
+
+    $("#" + id + "-screenshot").fadeIn(300);
+
+    const region = id.split("-")[1];
+
+    $("." + region + "-text").addClass("move");
+
   });
 
-  $(document).on("click", ".close-screenshot", function(){
-    $(this).parent().hide();
+  $(document).on("click", ".close-screenshot", function () {
+
+    $(".slider").hide();
+
+    $(".hide").removeClass("move");
   });
 
 });
