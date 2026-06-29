@@ -1,0 +1,14 @@
+{ 
+  "hex": "reachingTrail",
+  "name":"Reaching Trail",
+  "img": "/location/of/the/image.png",
+  "alt": "reaching trail map",
+  "structures": [
+    {"type": "IC", "location": "A1"},
+    {"type": "IC", "location": "B9"},
+    {"type": "WS", "location": "F6"},
+    {"type": "RD", "location": "D2"},
+    {"type": "SC", "location": "B8"},
+    {"type": "UF", "location": "I7"}
+  ]
+}
