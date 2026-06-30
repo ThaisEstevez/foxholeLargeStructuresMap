@@ -1,0 +1,36 @@
+{
+  "hex": "reachingTrail",
+  "name": "Reaching Trail",
+  "img": "/Resource/Hexes/reachingTrailHex.png",
+  "alt": "reaching trail map",
+  "position": [
+    "36%",
+    "54%"
+  ],
+  "structures": [
+    {
+      "type": "IC",
+      "location": "A1"
+    },
+    {
+      "type": "IC",
+      "location": "B9"
+    },
+    {
+      "type": "WS",
+      "location": "F6"
+    },
+    {
+      "type": "RD",
+      "location": "D2"
+    },
+    {
+      "type": "SC",
+      "location": "B8"
+    },
+    {
+      "type": "UF",
+      "location": "I7"
+    }
+  ] 
+}
