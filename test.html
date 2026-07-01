@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Foxhole map</title>
+  <link rel="stylesheet" type="text/css" href="style.css?version=1.1">
+</head>
+
+<body>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="test.js"></script>
+
+  <header>
+    <nav>
+      <ul>
+        <li><a href="howManyToKill.html">Section 1</a></li>
+        <li><a href="contact.html">Section 2</a></li>
+      </ul>
+    </nav>
+
+    <div class="title">
+      <h1>Foxhole</h1>
+      <h2>Large structures map</h2>
+    </div>
+  </header>
+
+  <div id="hex" class="hide position">
+    <h3 id="title"></h3>
+    <img id="miniMap" class="miniMap" src="" alt="">
+    <button class="close-btn">X</button>
+    <img id="miniMapIcon" src="" alt="">
+  </div>
+
+
+  <div class="map">
+    <img src="/Resource/Map/foxholeMap.webp" alt="Foxhole map">
+    
+    <div id="globalIcons">
+
+    </div>
+
+    <svg width="100%" height="100%" viewBox="0 0 677 411" version="1.1" id="svg1" xml:space="preserve"
+      xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg">
+      <defs id="defs1" />
+      <g id="layer1">
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 321.51997,0 34.18078,0.04600372 16.97537,29.12035328 -17.06739,29.396374 -33.76674,0.138012 -16.92936,-29.44238 z"
+          id="basinSionnach" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 271.1459,29.166357 33.49072,0.09201 17.2974,29.44238 -16.83737,29.442378 -34.13475,-0.09201 -16.83737,-29.258365 z"
+          id="speakingWoods" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 372.72211,29.258363 h 33.67474 l 17.2974,29.258365 -17.2974,29.534387 H 372.53809 L 355.70075,58.79275 Z"
+          id="howlCounty" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 118.68959,58.424719 h 33.76673 l 17.11338,29.718402 -17.20539,29.350369 -33.85874,-0.092 -16.83736,-29.718405 z"
+          id="kuuraStrand" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 220.08178,58.608734 33.95074,-0.09201 17.11338,29.718402 -17.11338,29.166364 -33.58271,0.092 -17.3894,-29.626394 z"
+          id="callumsCape" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 322.02601,58.608734 33.67474,0.184016 16.83734,29.718401 -16.74535,29.166359 H 321.75 L 304.91263,88.23513 Z"
+          id="reachingTrail" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 423.69425,58.332713 33.30667,-0.09201 17.3894,29.902417 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.258366 z"
+          id="clansheadValley" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 68.19518,87.916797 33.30667,-0.092 17.3894,29.902413 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="pariPeak" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 169.78955,88.036129 33.30667,-0.092 17.3894,29.902411 -17.02136,29.25837 -33.67471,-0.092 -17.38944,-29.25836 z"
+          id="nevishLine" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 271.037,88.098119 33.30667,-0.092 17.3894,29.902411 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="theMoors" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 373.01055,88.644674 33.30667,-0.092 17.3894,29.902406 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="viperPit" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 474.53113,87.729201 33.30667,-0.092 17.3894,29.902409 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="morgensCrossing" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 16.913562,117.05448 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38942963,-29.25836 z"
+          id="olavisWake" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 119.03316,117.60944 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="theGutter" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 220.34279,117.24546 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="stonecradle" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 322.24157,117.6619 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="callahansPassage" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 423.98066,117.36254 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="weatheredExpanse" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 525.40332,117.21967 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="godcrofts" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 68.038712,146.83068 33.306668,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.674708,-0.092 -17.38943,-29.25836 z"
+          id="palantineBerm" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 170.02761,146.8701 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25838 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="farranacCoast" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 271.10859,147.18656 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="theLinnOfMercy" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 373.14242,147.1257 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="marbanHollow" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 474.68562,146.75708 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="stlicanShelf" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 576.38095,146.56205 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="lykosIsle" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 118.98216,175.94443 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="fishermansRow" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 220.49029,176.48605 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="kingsCage" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 322.43312,176.67673 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="deadlands" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 423.91199,176.22146 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="theClahstra" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 525.50329,176.39506 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="tempestIsland" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 67.687188,205.44705 33.306672,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.674712,-0.092 -17.38943,-29.25836 z"
+          id="theOarbreakerIsles" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 169.86735,205.85045 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="westgate" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 271.58125,205.71599 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="lochMor" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 372.99086,205.59891 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="theDrownedVale" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 474.65983,205.75482 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="endlessShore" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 576.76638,205.4772 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="theFingers" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 118.93841,234.9155 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="stemaLanding" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 220.88993,234.99345 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="sableport" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 322.38125,235.08474 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="umbralWildwood" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 423.87257,235.08879 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="allodsBight" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 525.66848,234.81117 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="wresta" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 627.26731,235.11952 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="pipersEnclave" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 169.84678,264.52333 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="origin" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 271.53402,264.60593 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="theHeartlands" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 373.06823,264.43204 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="shackledChasm" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 474.80299,264.9047 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="reaversPass" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 576.42095,264.57926 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="tyrantFoothills" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 220.50885,293.66198 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="ashFields" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 322.17317,294.13029 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="greatMarch" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 423.54308,294.19114 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="terminus" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 525.85047,294.14333 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="onyx" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 271.10796,323.39694 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="redRiver" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 372.97857,323.75602 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="acrithia" class="hex-region" />
+        <path style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+          d="m 322.40821,353.33175 33.30667,-0.092 17.3894,29.90241 -17.02136,29.25837 -33.67471,-0.092 -17.38943,-29.25836 z"
+          id="kalokai" class="hex-region" />
+      </g>
+    </svg>
+
+  </div>
+
+</body>
+
+</html>
