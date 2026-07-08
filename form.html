@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Foxhole map</title>
+    <link rel="stylesheet" type="text/css" href="style.css?version=1.1">
+</head>
+
+<body>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="form.js"></script>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="test.html">Map</a></li>
+                <li><a href="form.html">Send your intel</a></li>
+            </ul>
+        </nav>
+
+        <div class="title">
+            <h1>Foxhole</h1>
+            <h2>Send your intel</h2>
+        </div>
+    </header>
+
+    <div class="formContent">
+        <form id="formContent">
+            <div class="formColumn1">
+                <label for="structureForm">Select the structure: </label>
+                <select name="structureForm" id="structureForm" required>
+                    <option value="">Choose one</option>
+                    <option value="IC">Intel Center</option>
+                    <option value="RD">Radar</option>
+                    <option value="UF">Underground Fortress</option>
+                    <option value="WS">Weather Station</option>
+                    <option value="SC">Storm Cannon</option>
+                </select>
+
+                <label for="screenshots">Screenshots: </label>
+                <input type="file" id="screenshots" name="screenshots" multiple>
+
+                <label for="description">Description: </label>
+                <textarea id="description" name="description" rows="7" cols="50"
+                    placeholder="1st screenshot: North defenses"></textarea>
+            </div>
+            <div class="formColumn2">
+                <label for="hexForm">Select the hex: </label>
+                <select name="hexForm" id="hexForm" required>
+                    <option value="">Choose one</option>
+                </select>
+                <p>Click the position in the map</p>
+
+                <div class="miniMapContainer">
+                    <img id="miniMapHex" class="miniMapHex" src="" alt="">
+                </div>
+
+                <input type="submit" value="Submit">
+
+            </div>
+        </form>
+    </div>
+
+</body>
